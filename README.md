@@ -31,13 +31,13 @@ You can click the Preview link to take a look at your changes.
 | 🔭 **Working on** | zerosh |
 | 🌱 **Learning** | Rust |
 | 📍 **Location** | Oujda, Oriental, Morocco |
-| 💼 **Role** | Talent |
+| 💼 **Role** | Talent @ Zone01Oujda |
 | 📫 **Email** | taha.hakkou42@gmail.com |
 
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8" />
+  <img src="https://skillicons.dev/icons?i=go,rust,java,js,ts,c,react,nodejs,spring,docker,aws,linux,git,postgres,mongodb,redis&perline=8" />
 </p>
 
 ## 🏆 Trophies
