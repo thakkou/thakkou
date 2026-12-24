@@ -4,27 +4,35 @@ You can click the Preview link to take a look at your changes.
 --->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Taha Hakkou&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building things on the internet&descAlignY=55" width="100%"/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Taha Hakkou+👋;Talent;Building things on the internet" alt="Typing SVG"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Taha%20Hakkou&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"
+    width="100%"
+    alt="Header"/>
+
+  <img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi%20there!%20I%27m%20Taha%20Hakkou%20%F0%9F%91%8B;Talent%20at%20Zone01%20Oujda;Building%20things%20on%20the%20internet"
+  alt="Typing SVG"/>
 </div>
 
 ## 🤝 Connect with me
 
-<p align="center">
-    
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thakkou)
-</p>
+<div align="center">
+  <a href="https://github.com/thakkou">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/taha-hakkou/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</div>
 
 ## 🧑‍💻 About Me
 
-| | |
+| WHAT? | Details |
 |:--|:--|
-| 🔭 **Working on** | YOUR_PROJECT |
-| 🌱 **Learning** | YOUR_LEARNING |
-| 📍 **Location** | YOUR_CITY, YOUR_COUNTRY |
+| 🔭 **Working on** | zerosh |
+| 🌱 **Learning** | Rust |
+| 📍 **Location** | Oujda, Oriental, Morocco |
 | 💼 **Role** | Talent |
-| 📫 **Email** | YOUR_EMAIL |
-| ⚡ **Fun fact** | YOUR_FUN_FACT |
+| 📫 **Email** | taha.hakkou42@gmail.com |
 
 ## 🛠 Tech Stack
 
